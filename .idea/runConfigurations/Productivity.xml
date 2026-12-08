@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Productivity" type="Application" factoryName="Application">
+    <envs>
+      <env name="DB_USERNAME" value="postgres" />
+      <env name="DB_PASSWORD" value="root" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="com.example.productivity.ProductivityApplication" />
+    <module name="smart-productivity-backend" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
